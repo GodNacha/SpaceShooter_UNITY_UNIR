@@ -1,0 +1,1239 @@
+fileFormatVersion: 2
+guid: 613df856603f3374b929d260d51abf9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9132053475045490246
+    second: NES - Gradius - Playable Characters - Vic Viper_0
+  - first:
+      213: 2634802577822255880
+    second: NES - Gradius - Playable Characters - Vic Viper_1
+  - first:
+      213: 8696257151385643626
+    second: NES - Gradius - Playable Characters - Vic Viper_2
+  - first:
+      213: -3975083097472731464
+    second: NES - Gradius - Playable Characters - Vic Viper_3
+  - first:
+      213: 8515963865395092068
+    second: NES - Gradius - Playable Characters - Vic Viper_4
+  - first:
+      213: 3823891776016502110
+    second: NES - Gradius - Playable Characters - Vic Viper_5
+  - first:
+      213: 3039282064124092109
+    second: NES - Gradius - Playable Characters - Vic Viper_6
+  - first:
+      213: -8819378354561570604
+    second: NES - Gradius - Playable Characters - Vic Viper_7
+  - first:
+      213: -6862729091126025910
+    second: NES - Gradius - Playable Characters - Vic Viper_8
+  - first:
+      213: -4962499989679080733
+    second: NES - Gradius - Playable Characters - Vic Viper_9
+  - first:
+      213: 2635442268137189269
+    second: NES - Gradius - Playable Characters - Vic Viper_10
+  - first:
+      213: 9145872529878507476
+    second: NES - Gradius - Playable Characters - Vic Viper_11
+  - first:
+      213: 3678027389685764078
+    second: NES - Gradius - Playable Characters - Vic Viper_12
+  - first:
+      213: 4457246757686431751
+    second: NES - Gradius - Playable Characters - Vic Viper_13
+  - first:
+      213: -3842608780503160964
+    second: NES - Gradius - Playable Characters - Vic Viper_14
+  - first:
+      213: -2229933811770556375
+    second: NES - Gradius - Playable Characters - Vic Viper_15
+  - first:
+      213: 1204539666257113952
+    second: NES - Gradius - Playable Characters - Vic Viper_16
+  - first:
+      213: 614903452212706713
+    second: NES - Gradius - Playable Characters - Vic Viper_17
+  - first:
+      213: -1651528079555547764
+    second: NES - Gradius - Playable Characters - Vic Viper_18
+  - first:
+      213: -1386117114486701266
+    second: NES - Gradius - Playable Characters - Vic Viper_19
+  - first:
+      213: 1524744619907951488
+    second: NES - Gradius - Playable Characters - Vic Viper_20
+  - first:
+      213: -1593828065925439696
+    second: NES - Gradius - Playable Characters - Vic Viper_21
+  - first:
+      213: 3122011268364189178
+    second: NES - Gradius - Playable Characters - Vic Viper_22
+  - first:
+      213: -5058516417315270440
+    second: NES - Gradius - Playable Characters - Vic Viper_23
+  - first:
+      213: 2039415353982491735
+    second: NES - Gradius - Playable Characters - Vic Viper_24
+  - first:
+      213: 6687445695978962101
+    second: NES - Gradius - Playable Characters - Vic Viper_25
+  - first:
+      213: -6094535500387669408
+    second: NES - Gradius - Playable Characters - Vic Viper_26
+  - first:
+      213: -213900931517810208
+    second: NES - Gradius - Playable Characters - Vic Viper_27
+  - first:
+      213: 959841136006344591
+    second: NES - Gradius - Playable Characters - Vic Viper_28
+  - first:
+      213: -5560036467436009639
+    second: NES - Gradius - Playable Characters - Vic Viper_29
+  - first:
+      213: -6054189915728778733
+    second: NES - Gradius - Playable Characters - Vic Viper_30
+  - first:
+      213: -6584637795251667316
+    second: NES - Gradius - Playable Characters - Vic Viper_31
+  - first:
+      213: -6078842105133855726
+    second: NES - Gradius - Playable Characters - Vic Viper_32
+  - first:
+      213: 1573887655074075031
+    second: NES - Gradius - Playable Characters - Vic Viper_33
+  - first:
+      213: 7514628362600146181
+    second: NES - Gradius - Playable Characters - Vic Viper_34
+  - first:
+      213: -6311787548213429287
+    second: NES - Gradius - Playable Characters - Vic Viper_35
+  - first:
+      213: 6114437259260170904
+    second: NES - Gradius - Playable Characters - Vic Viper_36
+  - first:
+      213: -3923203245893664785
+    second: NES - Gradius - Playable Characters - Vic Viper_37
+  - first:
+      213: -5219785656786323210
+    second: NES - Gradius - Playable Characters - Vic Viper_38
+  - first:
+      213: -4592411433694576098
+    second: NES - Gradius - Playable Characters - Vic Viper_39
+  - first:
+      213: 7411442167326785536
+    second: NES - Gradius - Playable Characters - Vic Viper_40
+  - first:
+      213: 1217551459778140273
+    second: NES - Gradius - Playable Characters - Vic Viper_41
+  - first:
+      213: 2876182167896646501
+    second: NES - Gradius - Playable Characters - Vic Viper_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 116
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45bea107d3012354faa7ecf6ce81ce0b
+      internalID: -9132053475045490246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_1
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 116
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4ec5016a4525cb438ab1cb714afa4de
+      internalID: 2634802577822255880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 117
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d03ee587d75edab4f97b4ecfd3931c4c
+      internalID: 8696257151385643626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 118
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a05c7be0350dacb4ba6b85e1b659ddc5
+      internalID: -3975083097472731464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_4
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 116
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d041af542ed71740a82b57d9a6773f1
+      internalID: 8515963865395092068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_5
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 114
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 086490f3f4ae5ed4c9963081d240b342
+      internalID: 3823891776016502110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_6
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 117
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3316b724243d3c41adf686ff0e11b5d
+      internalID: 3039282064124092109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_7
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 94
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c909d0ffe9c96a74aa4b950a46d155f2
+      internalID: -8819378354561570604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_8
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 94
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0983b4d9212675440be65e5240095fb6
+      internalID: -6862729091126025910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_9
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 94
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48d7ece8812a61743aee3eb37d9f0b65
+      internalID: -4962499989679080733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_10
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 94
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 147323b1bde081e48911282808a93907
+      internalID: 2635442268137189269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_11
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 94
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11086d14d92db58449057bb0c958d0f9
+      internalID: 9145872529878507476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_12
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 94
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e525f233a33325479fa4095ddf76327
+      internalID: 3678027389685764078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_13
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 95
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa3edb62e6c6ef740b3bc8860562cc48
+      internalID: 4457246757686431751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_14
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 95
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 508476f322a6cb84391ff8d0bb75fd1a
+      internalID: -3842608780503160964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_15
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 95
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41a9041f127e0c94994187872994680e
+      internalID: -2229933811770556375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_16
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 95
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94e33a6dad05be34ab85c42200fc90fb
+      internalID: 1204539666257113952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_17
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 77
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fc095199a6ce454b9f5d5c4de5ea8d1
+      internalID: 614903452212706713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_18
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 77
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14b989a8b0ebefe47b35f1bf6c67e330
+      internalID: -1651528079555547764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_19
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 78
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7dc4e67f072cdd45a7d7bc76bfaedfa
+      internalID: -1386117114486701266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_20
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 76
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93310621fd1f6e84fac151d96bd9c110
+      internalID: 1524744619907951488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_21
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 79
+        width: 18
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00f2bdbef6ee3a2449a9c28f88f631b5
+      internalID: -1593828065925439696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_22
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 77
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 958a2e7102e4a5d40bee057193a33292
+      internalID: 3122011268364189178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_23
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 75
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cac8028091736ca4c90d0435a99000bb
+      internalID: -5058516417315270440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_24
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 73
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a176fa9a6fc35c7488f89a7d83dcdc6c
+      internalID: 2039415353982491735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_25
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 73
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fb157e2103ec1b489f73c8488b31e5c
+      internalID: 6687445695978962101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_26
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 73
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5f8bdee5bc2bc34aa117b661f5a8eb4
+      internalID: -6094535500387669408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_27
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 73
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e4728aa2ca84cb41bf02ecf384b2eda
+      internalID: -213900931517810208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_28
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 73
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf3fb8e6611d2e74ab3912fbe1c3ae17
+      internalID: 959841136006344591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_29
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 73
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57e1411974a2533468b407e65de96615
+      internalID: -5560036467436009639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_30
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 73
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2eb336e54f8bb24c8daf20d1fbadead
+      internalID: -6054189915728778733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_31
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 73
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a46e613160ea01c448e2c6ed81ebdddd
+      internalID: -6584637795251667316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_32
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 45
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31813074b9c67db44a6e98c2961233a0
+      internalID: -6078842105133855726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_33
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 44
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccdb056985f553e46970c649d6cefc06
+      internalID: 1573887655074075031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_34
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 43
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2927e7bc4bc50546b401c3b5b92c871
+      internalID: 7514628362600146181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_35
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 40
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e39a39148559074689659ad76f7412f
+      internalID: -6311787548213429287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_36
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 39
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06227ea0e1cc7224eaef6c89fe8241df
+      internalID: 6114437259260170904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_37
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 39
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b45950e7b29d16e4bad5e82b052ec1c9
+      internalID: -3923203245893664785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_38
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 38
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2523dc28e8c864a4dafc0ebb362b92a7
+      internalID: -5219785656786323210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_39
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 32
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51ba560c81ff4a742812f0c7bfc6a6f4
+      internalID: -4592411433694576098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_40
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 9
+        width: 66
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 914a0247cb17b9a4c8b88b869a22d6cc
+      internalID: 7411442167326785536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_41
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 9
+        width: 60
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8053c80056d8f594daedeb05cb7798ef
+      internalID: 1217551459778140273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Gradius - Playable Characters - Vic Viper_42
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 9
+        width: 30
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e73d261340d3e547a224ee2cf207fb8
+      internalID: 2876182167896646501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3d070574c11b37545a6264860b84cf4c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: True
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":true,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      NES - Gradius - Playable Characters - Vic Viper_0: -9132053475045490246
+      NES - Gradius - Playable Characters - Vic Viper_1: 2634802577822255880
+      NES - Gradius - Playable Characters - Vic Viper_10: 2635442268137189269
+      NES - Gradius - Playable Characters - Vic Viper_11: 9145872529878507476
+      NES - Gradius - Playable Characters - Vic Viper_12: 3678027389685764078
+      NES - Gradius - Playable Characters - Vic Viper_13: 4457246757686431751
+      NES - Gradius - Playable Characters - Vic Viper_14: -3842608780503160964
+      NES - Gradius - Playable Characters - Vic Viper_15: -2229933811770556375
+      NES - Gradius - Playable Characters - Vic Viper_16: 1204539666257113952
+      NES - Gradius - Playable Characters - Vic Viper_17: 614903452212706713
+      NES - Gradius - Playable Characters - Vic Viper_18: -1651528079555547764
+      NES - Gradius - Playable Characters - Vic Viper_19: -1386117114486701266
+      NES - Gradius - Playable Characters - Vic Viper_2: 8696257151385643626
+      NES - Gradius - Playable Characters - Vic Viper_20: 1524744619907951488
+      NES - Gradius - Playable Characters - Vic Viper_21: -1593828065925439696
+      NES - Gradius - Playable Characters - Vic Viper_22: 3122011268364189178
+      NES - Gradius - Playable Characters - Vic Viper_23: -5058516417315270440
+      NES - Gradius - Playable Characters - Vic Viper_24: 2039415353982491735
+      NES - Gradius - Playable Characters - Vic Viper_25: 6687445695978962101
+      NES - Gradius - Playable Characters - Vic Viper_26: -6094535500387669408
+      NES - Gradius - Playable Characters - Vic Viper_27: -213900931517810208
+      NES - Gradius - Playable Characters - Vic Viper_28: 959841136006344591
+      NES - Gradius - Playable Characters - Vic Viper_29: -5560036467436009639
+      NES - Gradius - Playable Characters - Vic Viper_3: -3975083097472731464
+      NES - Gradius - Playable Characters - Vic Viper_30: -6054189915728778733
+      NES - Gradius - Playable Characters - Vic Viper_31: -6584637795251667316
+      NES - Gradius - Playable Characters - Vic Viper_32: -6078842105133855726
+      NES - Gradius - Playable Characters - Vic Viper_33: 1573887655074075031
+      NES - Gradius - Playable Characters - Vic Viper_34: 7514628362600146181
+      NES - Gradius - Playable Characters - Vic Viper_35: -6311787548213429287
+      NES - Gradius - Playable Characters - Vic Viper_36: 6114437259260170904
+      NES - Gradius - Playable Characters - Vic Viper_37: -3923203245893664785
+      NES - Gradius - Playable Characters - Vic Viper_38: -5219785656786323210
+      NES - Gradius - Playable Characters - Vic Viper_39: -4592411433694576098
+      NES - Gradius - Playable Characters - Vic Viper_4: 8515963865395092068
+      NES - Gradius - Playable Characters - Vic Viper_40: 7411442167326785536
+      NES - Gradius - Playable Characters - Vic Viper_41: 1217551459778140273
+      NES - Gradius - Playable Characters - Vic Viper_42: 2876182167896646501
+      NES - Gradius - Playable Characters - Vic Viper_5: 3823891776016502110
+      NES - Gradius - Playable Characters - Vic Viper_6: 3039282064124092109
+      NES - Gradius - Playable Characters - Vic Viper_7: -8819378354561570604
+      NES - Gradius - Playable Characters - Vic Viper_8: -6862729091126025910
+      NES - Gradius - Playable Characters - Vic Viper_9: -4962499989679080733
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
